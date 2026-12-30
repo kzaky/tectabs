@@ -1,24 +1,17 @@
-#Clean Blog by Start Bootstrap - Jekyll Version
+# TecTabs
 
-The official Jekyll version of the Clean Blog theme by [Start Bootstrap](http://startbootstrap.com/).
+![built with: Jekyll](https://img.shields.io/badge/built_with-Jekyll-cc0000) ![theme: Clean Blog](https://img.shields.io/badge/theme-Clean_Blog-4b5563) ![status: archived](https://img.shields.io/badge/status-archived-9ca3af)
 
-###[View Live Demo &rarr;](http://blackrockdigital.github.io/startbootstrap-clean-blog-jekyll/)
+> This repository is archived. It is kept as a record of older work and is not maintained.
 
-## Before You Begin
+TecTabs was a blog I set up on [Jekyll](https://jekyllrb.com) using the [Clean Blog theme by Start Bootstrap](https://startbootstrap.com/theme/clean-blog). This repository is close to the stock theme: the six posts in `_posts` are the theme's samples, and `_config.yml` still has the theme's default title.
 
-In the _config.yml file, the base URL is set to /startbootstrap-clean-blog-jekyll which is this themes gh-pages preview. It's recommended that you remove the base URL before working with this theme locally!
+My later personal site started from the same theme: [khaledzaky_blog_resume_website](https://github.com/kzaky/khaledzaky_blog_resume_website). The current one is [khaledzaky.com](https://github.com/kzaky/khaledzaky.com).
 
-It should look like this:
-`baseurl: ""`
+## Run it
 
-## What's Included
+```bash
+jekyll serve        # then open http://localhost:4000
+```
 
-A full Jekyll environment is included with this theme. If you have Jekyll installed, simply run `jekyll serve` in your command line and preview the build in your browser. You can use `jekyll serve --watch` to watch for changes in the source files as well.
-
-A Grunt environment is also included. There are a number of tasks it performs like minification of the JavaScript, compiling of the LESS files, adding banners to apply the MIT license, and watching for changes. Run the grunt default task by entering `grunt` into your command line which will build the files. You can use `grunt watch` if you are working on the JavaScript or the LESS.
-
-You can run `jekyll serve --watch` and `grunt watch` at the same time to watch for changes and then build them all at once.
-
-## Support
-
-Visit Clean Blog's template overview page on Start Bootstrap at http://startbootstrap.com/template-overviews/clean-blog/ and leave a comment, email feedback@startbootstrap.com, or open an issue here on GitHub for support.
+The theme's code and styles are MIT licensed by Start Bootstrap.
